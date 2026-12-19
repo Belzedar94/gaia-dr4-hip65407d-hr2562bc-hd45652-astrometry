@@ -1,0 +1,15 @@
+{
+  "pair_name": "LDS 169 (HIP 31293 A + HIP 31292 B)",
+  "primary_source_id": "5260759175761501696",
+  "secondary_source_id": "5260759175761502976",
+  "primary_ra_deg": 98.42448649997843,
+  "primary_dec_deg": -75.62862402188453,
+  "secondary_ra_deg": 98.43841744752133,
+  "secondary_dec_deg": -75.62369439777564,
+  "secondary_parallax_mas": 113.07763399114398,
+  "primary_parallax_nss_mas": 113.06413197136385,
+  "primary_mass_msun": 0.431,
+  "secondary_mass_msun": 0.27,
+  "prior_literature": "WDS / Luyten LDS 169 / Tokovinin (2018) / Gaia DR4 System 235 (arXiv:2612.03619, Zenodo 23489011)",
+  "note": "Primary HIP 31293 has blank parallax in gaiadr4.gaia_source (parallax present in nss_acceleration_astro), explaining why a gaia_source-only parallax filter missed the 21.678 arcsec (191.7 AU) neighbor in R1."
+}

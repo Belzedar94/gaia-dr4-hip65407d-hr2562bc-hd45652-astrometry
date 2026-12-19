@@ -1,0 +1,54 @@
+{
+  "audit_utc": "2026-12-19T16:45:00Z",
+  "revision": "bundle_p2_v2 (R2 post-Astra audit)",
+  "hunt_id": "gaia-dr4-known-exoplanet-astrometry",
+  "hunt_url": "https://skydex.org/hunts.txt?id=gaia-dr4-known-exoplanet-astrometry",
+  "priority_policy": "No blanket global priority claim is made. Specific archival overlaps, concurrent SkyDex submissions, and published literature are credited explicitly below.",
+  "gaia_dr4_tables_screened_count": 24,
+  "skydex_snapshot_screened": "SkyDex main at 2026-12-19 15:40 UTC (2,983 Markdown, 4,681 CSV files, 11 hunt submissions, open PR heads)",
+  "literature_screened": "206 arXiv EP/SR metadata records, 91 selected 2025-2026 papers, earlier literature, and 235 sampled Zenodo records",
+  "simbad_status": "UNVERIFIED_SERVICE_UNAVAILABLE_2026-12-19 (CDS Strasbourg & CfA mirrors timed out; verified via ESA Gaia DR4, NASA Exoplanet Archive, VizieR, arXiv, IOP MRT, and Zenodo)",
+  "parent_sweep_disclosure": "Local parent sweep files (1,249 planets across 816 hosts / 796 distinct DR4 matches; 2,943 nearby sources; 66 and 22 epoch-sweep tables) are not replayed inside this target-level bundle; no survey completeness or population discovery-rate claim is made.",
+  "targets_clearance": {
+    "HIP_65407": {
+      "source_id": "1553084230347385344",
+      "scale_v1_grade": "B . E1 . [OBJ]",
+      "in_any_dr4_nss_or_rv_orbit_table": false,
+      "prior_claim_for_planet_d": false,
+      "prior_credit": "Hebrard et al. (2016, A&A 588, A145, arXiv:1602.04622) discovered inner warm giants b (28.1 d) and c (67.3 d), allowed -0.6 to +7.8 m/s/yr RV drift, and established an i >= 10 deg stability floor for b,c. Morgan et al. (2025, ApJS 280, 76) published 6 HPF RVs. Prior SkyDex census_hosts.csv lists HIP 65407 b,c. Zero prior claim of outer companion HIP 65407 d surfaced."
+    },
+    "HR_2562": {
+      "source_id": "5480006192386819456",
+      "scale_v1_grade": "B . E1 . [OBJ]",
+      "in_any_dr4_nss_or_rv_orbit_table": false,
+      "in_dr4_nss_acceleration_astro": true,
+      "prior_claim_for_planet_c": false,
+      "prior_credit": "Konopacky et al. (2016) discovered HR 2562 B; Maire et al. (2018, arXiv:1804.04584) considered an unresolved inner companion; Zhang et al. (2023, arXiv:2302.04893), Godoy et al. (2024), and Roberts et al. (2025, arXiv:2509.14321) constrained HR 2562 B from GPI/ALMA/JWST/GRAVITY + HGCA. Prior SkyDex controls_3000.csv lists HR 2562. Zero prior Gaia DR4 epoch astrometry fit for HR 2562 c surfaced."
+    },
+    "HD_45652": {
+      "source_id": "3327980255695313792",
+      "scale_v1_grade": "B . E2 . [OBJ]",
+      "in_any_dr4_nss_or_rv_orbit_table": false,
+      "in_dr4_nss_acceleration_astro": true,
+      "concurrent_skydex_overlap": "SkyDex PR #2425 by @SinatrasC (opened 2026-12-19 15:30:24 UTC, merged 15:32:09 UTC) independently reports the same 70 Gaia DR4 transits and 7p dBIC = +56.36.",
+      "prior_credit": "Santos et al. (2008) inner planet b; Brandt (2021) HGCA constant-motion chi2 = 23.23 (2 dof); Ment et al. (2018) +2.83 +/- 0.21 m/s/yr RV trend; Do O et al. (arXiv:2609.37160) proposed outer companion; @SinatrasC SkyDex PR #2425 (2026-12-19)."
+    },
+    "HIP_31292": {
+      "source_id": "5260759175761502976",
+      "scale_v1_grade": "C . E2 . [OBJ]",
+      "excluded_from_discovery_count": true,
+      "role_note": "KNOWN_BINARY_CROSSCHECK ONLY -- Hidden-companion inference WITHDRAWN. Curvature is explained (chi2 = 1.12 on 2 dof) by known physical primary companion LDS 169 / HIP 31293 (Gaia DR4 5260759175761501696) at 21.678 arcsec (191.7 AU projected, M_A = 0.431 M_sun).",
+      "prior_credit": "WDS / Luyten LDS 169 / Tokovinin (2018); Gaia DR4 System 235 (arXiv:2612.03619, Zenodo 23489011); prior SkyDex pc2.csv curvature entry."
+    }
+  },
+  "positive_controls": {
+    "LP_768-113": {
+      "source_id": "2450599697900838912",
+      "credit": "Gaia DR4 nss_two_body_orbit published benchmark (P=1335.32 d, a0=0.11835 mas, i=109.51 deg)"
+    },
+    "HD_122562": {
+      "source_id": "1247279294695975168",
+      "credit": "Wilson et al. (2016) & Feng et al. (2022) known eccentric BD HD 122562 b (P~2778 d > 5.5 yr partial orbit, e~0.71)"
+    }
+  }
+}

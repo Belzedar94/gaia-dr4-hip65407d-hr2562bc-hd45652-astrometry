@@ -1,0 +1,107 @@
+{
+  "schema_version": "capa6-v2.0",
+  "n_internal_boxes": 15,
+  "n_internal_pass": 15,
+  "n_internal_fail": 0,
+  "box16_status": "EXTERNAL_PENDING",
+  "overall_internal_status": "PASS",
+  "failed_boxes": [],
+  "boxes": [
+    {
+      "box": 1,
+      "name": "Honest archival provenance & credits (zero blanket priority claims)",
+      "status": "PASS",
+      "metric": "SinatrasC PR #2425, HGCA, Ment+18, Do O+26, Maire+18, Roberts+25, Hebrard+16, Morgan+25, LDS 169/Sys 235 & prior SkyDex CSVs explicitly credited"
+    },
+    {
+      "box": 2,
+      "name": "Certified Gaia DR4 FoV bit ((transit_id >> 15) & 1) 100% 106.5-min pair flip",
+      "status": "PASS",
+      "metric": "137/137 consecutive basic-angle pairs flipped across all 6 targets"
+    },
+    {
+      "box": 3,
+      "name": "Positive-control parity (LP 768-113 b blind <2.1% & HD 122562 b partial orbit)",
+      "status": "PASS",
+      "metric": "LP 768-113: dP=-1.89%, da0=-1.18%, di=+2.01%; HD 122562: dBIC=+267.7, fixed-RV SNR=15.1"
+    },
+    {
+      "box": 4,
+      "name": "Time-system alignment (TDB), perspective correction, NSS masks & projected accel errors",
+      "status": "PASS",
+      "metric": "All AL/RV/SOPHIE/HPF aligned to BJD_TDB; HD 45652 |a|=0.10781+/-0.01093 (NSS dBIC7=46.46); HIP 31292 NSS dBIC7=15.53"
+    },
+    {
+      "box": 5,
+      "name": "Multiplicity-cleaned empirical single-star controls (0/25 G6 + 0/26 G9 >= 30)",
+      "status": "PASS",
+      "metric": "Removed 3 NSS + 6 GBMS multiplicity matches -> 0/25 G6 (max=22.68, CP95<=11.29%) & 0/26 G9 (max=25.72, CP95<=10.88%)"
+    },
+    {
+      "box": 6,
+      "name": "Randomized full-control injection-recovery (153 trials across all 51 clean controls)",
+      "status": "PASS",
+      "metric": "3 random phase/orientation trials per clean control: HR 2562 c-like 54/75 (72.0%); HIP 65407 d-like 49/78 (62.8%)"
+    },
+    {
+      "box": 7,
+      "name": "HIP 65407 d free-b,c + 2-jitter + BIS/slope + Morgan HPF + inner-reflex joint verification",
+      "status": "PASS",
+      "metric": "Free b,c + 2jit dBIC=+24.93 (P=1014.5 d, i=14.2 deg); +slope/BIS=+18.55; +6 HPF=+20.44"
+    },
+    {
+      "box": 8,
+      "name": "HR 2562 physical 3D B+c joint fit (70 AL + 35 RVs + 20 Roberts+25) vs empirical 9p jerk",
+      "status": "PASS",
+      "metric": "Physical B-only jerk=0.00154 vs empirical 0.107 mas/yr^3; physical B+c dBIC=+18.49 (AL +39.62, img +3.80); vs empirical 9p=+1.61; 100.2 d RV penalty=-31.2/-24.4"
+    },
+    {
+      "box": 9,
+      "name": "HIP 31292 known-binary LDS 169 cross-check (hidden-companion claim withdrawn)",
+      "status": "PASS",
+      "metric": "LDS 169 / HIP 31293 at 21.679 arcsec (191.7 AU) matches observed accel with chi2=1.11 (2 dof); excluded from discovery count"
+    },
+    {
+      "box": 10,
+      "name": "4-day gap-grouped LOO, May 8-12 drop, FoV parity & 100-day GP red-noise checks",
+      "status": "PASS",
+      "metric": "4d-group LOO min: HIP=38.59, HR=34.69; May 8-12 drop HIP=44.07; 100d GP dBIC: HIP=+18.79, HR=+18.21"
+    },
+    {
+      "box": 11,
+      "name": "4-chain MCMC convergence, isotropic prior reweighting & two-branch node accounting",
+      "status": "PASS",
+      "metric": "HR Rhat=1.0050 ESS=(528,858), 2-branch P(<20)=45.9%; HIP Rhat=1.0072 ESS=(866,937), iso i=11.51 deg"
+    },
+    {
+      "box": 12,
+      "name": "Exact Julian 2027-2028 ephemerides with node-averaged HIP 65407 d RV forecast",
+      "status": "PASS",
+      "metric": "J2027.0 = JD 2461406.75; HIP 65407 d node-averaged RV(2027.0) = -1.44 +/- 4.19 m/s"
+    },
+    {
+      "box": 13,
+      "name": "300-DPI visual geometry audit (0 clipped text/data, 0 overlaps, 0 legend-covered vertices, 0 omitted draws)",
+      "status": "PASS",
+      "metric": "4 figs @ 300 DPI: clipped_text=0, overlaps=0, clipped_data=0, legend_covered=0, omitted_hist_draws=0"
+    },
+    {
+      "box": 14,
+      "name": "Strict RFC-8259 JSON, lossless 64-bit string IDs, zero network & zero warning suppression",
+      "status": "PASS",
+      "metric": "Pure stdlib + numpy + scipy + matplotlib offline pipeline; 0 NaN/Inf; all source_id stored as str"
+    },
+    {
+      "box": 15,
+      "name": "Honest Discovery Classification Scale v1.0 grading & candid unresolved-alternative disclosure",
+      "status": "PASS",
+      "metric": "Overall B . E1 . [POP]; HIP 65407 d & HR 2562 at B . E1 . [OBJ]; HD 45652 at B . E2 . [OBJ]; HIP 31292 at C . E2 . [OBJ] (excluded)"
+    },
+    {
+      "box": 16,
+      "name": "External prospective 2027-2028 RV+activity / Gaia DR5 / VLTI-GRAVITY confirmation (E3/E4)",
+      "status": "EXTERNAL_PENDING",
+      "metric": "Awaiting external prospective multiseason RVs + activity indices (HIP 65407 d) and DR5/GRAVITY (HR 2562 c)"
+    }
+  ]
+}
